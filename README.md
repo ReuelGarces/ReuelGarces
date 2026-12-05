@@ -1,12 +1,63 @@
 ![Reuel Garcês — Engenharia de Computação e Software](./assets/profile-banner.svg)
 
-Engenheiro de Computação e desenvolvedor de software. Crio sistemas para domínios técnicos, com foco atual em engenharia automotiva.
+Engenheiro de Computação, pós-graduado em Engenharia de Software. Desenvolvo sistemas e ferramentas com foco em arquitetura de software, segurança, automação e integração de agentes de IA ao ciclo de desenvolvimento.
 
-## Skills
+**Engenharia de Software · Arquitetura de Sistemas · Cloud & DevOps · Desenvolvimento assistido por IA**
 
-**Web:** Next.js · React · TypeScript · Tailwind CSS · Motion  
-**Backend e desktop:** Node.js · Fastify · C# · .NET · WPF · MVVM  
-**Dados e APIs:** PostgreSQL · Drizzle ORM · REST · ConnectRPC · Protocol Buffers
+[Portfólio profissional](https://reuelgarces.com.br) · [GitHub](https://github.com/ReuelGarces)
+
+## Projetos em destaque
+
+### 01 — Dev Workflow
+
+Metodologia e ferramenta local-first para desenvolvimento de software assistido por agentes de IA. Integra governança, inteligência de contexto, planejamento, execução, validação e documentação de projetos, com CLI e interface visual opcional.
+
+`Python` · `PowerShell` · `Git` · `MCP` · `Agent Skills`
+
+[Repositório privado](https://github.com/ReuelGarces/dev-workflow) · Em evolução
+
+### 02 — Pront.app.br
+
+Plataforma de gestão clínica e prontuário eletrônico. A segunda versão tem como diretrizes arquitetura modular, isolamento multi-tenant, rastreabilidade e segurança e privacidade desde a concepção.
+
+`Rust` · `TypeScript` · `Security by Design` · `Privacy by Design`
+
+[Repositório privado](https://github.com/ReuelGarces/pront.app.br) · V2 em desenvolvimento
+
+### 03 — Ultimate ECU Database
+
+Sistema híbrido de gestão de laboratório de eletrônica automotiva e banco de dados de engenharia para veículos, motores, ECUs e componentes. Reúne catálogo técnico, conectores, pinouts, estoque e processos administrativos.
+
+`C#` · `.NET` · `WPF` · `Node.js` · `Fastify` · `PostgreSQL` · `ConnectRPC`
+
+[Repositório privado](https://github.com/ReuelGarces/ultimateECUdatabase) · Em desenvolvimento
+
+### 04 — O que fazer?
+
+Aplicação web de organização pessoal com perfis independentes, atividades, categorias, recorrência e backups. Combina uma interface responsiva com persistência local e autenticação no servidor.
+
+`Next.js` · `React` · `TypeScript` · `SQLite` · `Drizzle ORM`
+
+[Explorar código-fonte](https://github.com/ReuelGarces/o-que-fazer) · Repositório público
+
+### 05 — Portfólio pessoal
+
+Experiência web de apresentação profissional com composição tipográfica, transições de interface e atenção à responsividade e acessibilidade.
+
+`Next.js` · `React` · `Tailwind CSS` · `Motion`
+
+[Repositório privado](https://github.com/ReuelGarces/portifolioReuel) · Em desenvolvimento
+
+## Tecnologias e competências
+
+| Área | Tecnologias |
+| --- | --- |
+| Linguagens | TypeScript · JavaScript · Rust · C# · Python · SQL |
+| Web | Next.js · React · Tailwind CSS · Motion |
+| Backend e desktop | Node.js · Fastify · .NET · WPF · MVVM |
+| Dados e integração | PostgreSQL · SQLite · Drizzle ORM · REST · ConnectRPC · Protocol Buffers |
+| Infraestrutura e automação | Docker · Linux · Coolify · Git · GitHub Actions · PowerShell |
+| Engenharia assistida por IA | MCP · Agent Skills · Engenharia de contexto · Automação de workflows |
 
 ## Atividade no GitHub
 
@@ -20,24 +71,6 @@ Engenheiro de Computação e desenvolvedor de software. Crio sistemas para domí
 
 <!-- O workflow requer o segredo GH_STATS_TOKEN com escopo read:user para incluir contribuições privadas. -->
 
-## Projetos em destaque
+---
 
-### Ultimate ECU Database
-
-Sistema de gestão para laboratório de eletrônica automotiva e base de engenharia para ECUs, conectores, pinouts e estoque.
-
-![Node.js](https://img.shields.io/badge/Node.js-22%2B-111111?style=flat-square&logo=node.js&logoColor=white)
-![C sharp e .NET](https://img.shields.io/badge/C%23%20%2F%20.NET-10-111111?style=flat-square&logo=csharp&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-111111?style=flat-square&logo=postgresql&logoColor=white)
-
-[Repositório privado](https://github.com/g4rces/ultimateECUdatabase)
-
-### Portfólio pessoal
-
-Experiência web em Next.js, React e Motion, com uma apresentação tipográfica e projetos em preparação.
-
-![Next.js](https://img.shields.io/badge/Next.js-16-111111?style=flat-square&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-19-111111?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-111111?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
-
-[Repositório privado](https://github.com/g4rces/portifolioReuel)
+[reuelgarces.com.br](https://reuelgarces.com.br)
